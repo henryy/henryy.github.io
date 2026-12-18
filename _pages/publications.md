@@ -10,6 +10,8 @@ author_profile: true
 
 ### 2026
 
+* Maosen Zhang, Jianshuo Dong, Lu boting, Li Wenyue, Xiaoping Zhang, Tianwei Zhang, Jie Zhang, **Han Qiu**\*. "The Model’s Tell: Measuring Context-Leakage Attack Signals with Behavior Gauges." International Conference on Learning Representations (ICLR) 2027. 
+
 * Qingjie Zhang, Ziqi Tang, Jie Zhang, Gelei Deng, Jinfeng Li, YueFeng Chen, Yitong Yang, Hui Xue, Tianwei Zhang, **Han Qiu**\*. "Auditing Chinese Web-scale Corpora via Sampled BPE Token Statistics." The Conference on Empirical Methods in Natural Language Processing (EMNLP) 2026 Main.
 
 * Qingjie Zhang, Yujia Fu, Yang Wang, Liu Yan, Tao Wei, Ke Xu, Minlie Huang, **Han Qiu**\*. "Stop Before You Fail: Operational Capability Boundaries for Mitigating Unproductive Reasoning in Large Reasoning Models." The Conference on Empirical Methods in Natural Language Processing (EMNLP) 2026 Main.
